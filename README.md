@@ -42,6 +42,31 @@ The method has been reported to work on these devices:
 
 These are user-reported results, not independently verified compatibility certifications. Results may differ by exact model number, region, firmware, and installed Samsung components.
 
+## Android DeX-style Desktop for Unsupported Phones
+
+This is a separate project idea: create an Android app that brings a **desktop-style experience inspired by Samsung DeX** to older Android phones and other devices that do not support Samsung DeX.
+
+The goal is not to enable or unlock the real Samsung DeX software. Instead, the app would build its own desktop-like interface on top of Android.
+
+### Planned experience
+
+- A desktop-style home screen with app shortcuts.
+- Resizable or manageable app windows where Android and the apps allow it.
+- A taskbar and app launcher.
+- Keyboard and mouse support.
+- A layout designed for larger external displays.
+- Optional file-management and multitasking features.
+
+### Important limitations
+
+- This would be a DeX-inspired interface, not Samsung DeX.
+- Android version, device performance, and app compatibility will affect what is possible.
+- Some Android apps do not support freeform/resizable windows.
+- Connecting to an external monitor depends on the phone's hardware and available output options. Wireless casting or screen mirroring may work on some phones, but it does not automatically provide a true extended desktop.
+- An app cannot add missing USB-C video output, Miracast support, or other hardware capabilities.
+
+**Project status:** This section describes the planned direction. It does not mean that the Android desktop app has already been developed or released.
+
 ## Troubleshooting
 
 - **No DeX activity appears:** Your firmware may not include or expose that activity. A shortcut cannot create missing DeX components.
